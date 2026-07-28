@@ -1,0 +1,145 @@
+:root {
+    --text-color: rgb(15, 14, 14);
+    --link-colour: blue;
+    --backgroung-color: light yellow
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body{
+    font-family: 'poppins',sans-serif;
+    background-color: rgb(235, 228, 221);
+}
+a{
+    color: blue;
+    text-decoration: none;
+}
+/* nav bars */
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding:0 50px;
+    height: 80px;
+    align-items: center;
+}
+nav .left a {
+ color: var(--text-color);
+ font-size: 22px;
+ font-weight: 600;
+ padding-right: 40px;
+}
+nav .right a {
+    color: var(--text-color);
+    margin: 0 10px ;
+}
+
+nav .right a:last-child {
+    color: white;
+    background-color: var(--text-color);
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+ nav .right a span {
+    margin-left: 5px;
+ }
+
+ .hero-section{
+    display: flex;
+    justify-self: space-between;
+    padding: 0 50px;
+    align-items: normal;
+    margin: 50px 0;
+    margin-bottom: 100px;
+    gap: 40px;
+ }
+
+ .hero-section .text {
+    flex: 5;
+    text-align: left;
+    padding: 10px;
+ }
+ .hero-section.text h2{
+    font-size: 45px;
+ }
+.hero-section .text p {
+    max-width: 700px;
+    text-align: left;
+}
+ .hero-section .text .link {
+    margin-top: 25px;
+ }
+
+.hero-section .text .link a{
+    display: inline-block;
+    padding: 5px 10px;
+    border: 2px solid var(--link-colour);
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    transition: .1s;
+}
+.hero-section .text .link a:hover{
+    color: var(--text-color);
+    border: 2px solid var(--text-color);
+}
+
+  .hero-section .headshot {
+    flex: 2;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: right;
+ }
+  .hero-section .headshot img {
+    border-radius: 70%;
+    width: 400px;
+    height: 600px;
+    margin-top: -20px;
+  }
+
+  /* section 2 */
+  .skills-section{
+    padding: 0 50px;
+    margin-bottom: 100px;
+  }
+  .skills-secttion h2 {
+    text-align: center;
+    font-size: 35px;
+  }
+
+  .skills-secttion .text {
+    text-align: left;
+    margin-bottom: 20px;
+  }
+
+  .skills-secttion .cells {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+   @media (max-width:850px){
+/* SECTION 1 hero */
+    .hero-section .text h2{
+        font-size: 35px;
+    }
+   }
+ @media (max-width: 600px) {
+    nav {
+        padding: 0 20px;
+    }
+    nav .right a:last-child{
+        color: var(--text-color);
+        background-color: transparent;
+        padding: 0;
+    }
+    nav.right a span {
+        display: none;
+    }
+ }
